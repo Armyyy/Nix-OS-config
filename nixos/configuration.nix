@@ -132,6 +132,13 @@
       }
     ];
     packages = [ "org.vinegarhq.Sober" ];
+    # Sober refuses to launch when outdated ("This version of Sober is outdated"),
+    # so keep flatpaks current: on every rebuild + weekly timer.
+    update.onActivation = true;
+    update.auto = {
+      enable = true;
+      onCalendar = "weekly";
+    };
   };
 
   services.xserver.enable = true;
