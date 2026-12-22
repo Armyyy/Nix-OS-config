@@ -1,26 +1,26 @@
 {
   imports = [
     ./bat
-    ./bruno
-    ./bruno-cli
+    # ./bruno
+    # ./bruno-cli
     ./claude-code
-    ./claude-desktop
+    # ./claude-desktop
     ./csvlens
     ./devenv
     ./direnv
     ./discord
     ./dune
-    ./evince
+    # ./evince
     ./eza
     ./fastfetch
     ./fd
     ./fish
-    ./foot
-    ./freetube
+    # ./foot
+    # ./freetube
     ./fzf
     ./ghostty
     ./git
-    ./goose
+    # ./goose
     ./helix
     ./lazygit
     ./libreoffice
@@ -29,14 +29,12 @@
     ./mission-center
     ./mullvad-vpn
     ./neovim
-    ./ngrok
     ./nh
     ./nix-index
     ./nix-index-database-comma
     ./nix-tree
     ./nix-your-shell
     ./ocaml
-    ./osu-lazer
     ./peco
     ./pgcli
     ./playwright
@@ -48,15 +46,11 @@
     ./screen
     ./sdcv
     ./sober
-    ./sqlc
-    ./sqlite
-    ./sqlitebrowser
     ./starship
     ./television
     ./tgpt
     ./tmux
     ./top
-    ./tor-browser
     ./typst
     ./xclip
     ./yazi
