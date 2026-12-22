@@ -1,5 +1,11 @@
-{ lib, ... }:
+{ lib, pkgs, ... }:
 {
+  # roblox-gs / roblox-macro fish functions: run Sober inside gamescope (private
+  # Xwayland display) and drive it with xdotool, so macros never touch the real
+  # cursor/keyboard.
+  # gamescope itself comes from programs.gamescope in nixos/configuration.nix.
+  home.packages = [ pkgs.xdotool ];
+
   # Sober (Roblox) is installed as a flatpak (see nixos/configuration.nix).
   # Its bundled GTK/Pango + cairo cannot instantiate variable fonts, so any
   # text that resolves to NixOS's variable Noto fonts (e.g. NotoSans[wdth,wght].ttf)

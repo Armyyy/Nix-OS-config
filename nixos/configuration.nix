@@ -141,6 +141,14 @@
     };
   };
 
+  # gamescope for roblox-gs (see home-manager/programs/sober). capSysNice lets it
+  # raise its scheduling priority; without it gamescope warns
+  # "No CAP_SYS_NICE ... Performance will be affected" and stutters on NVIDIA.
+  programs.gamescope = {
+    enable = true;
+    capSysNice = true;
+  };
+
   services.xserver.enable = true;
 
   # Enable the KDE Plasma Desktop Environment.

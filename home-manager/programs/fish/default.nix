@@ -50,6 +50,14 @@
         body = builtins.readFile ./functions/fipre.fish;
         description = "fuzzy find files with bat preview";
       };
+      roblox-gs = {
+        body = builtins.readFile ./functions/roblox-gs.fish;
+        description = "run Sober (Roblox) in gamescope on a private display for roblox-macro";
+      };
+      roblox-macro = {
+        body = builtins.readFile ./functions/roblox-macro.fish;
+        description = "loop xdotool input into roblox-gs without touching real mouse";
+      };
       flist = {
         body = builtins.readFile ./functions/flist.fish;
         description = "list custom fish functions with descriptions";
