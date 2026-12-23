@@ -32,15 +32,16 @@
   };
 
   # KWin script that snaps new Ghostty windows to the right half of their screen.
-  # A Wayland session looks for scripts under kwin-wayland/, not kwin/.
-  xdg.dataFile."kwin-wayland/scripts/ghostty-tile" = {
+  # KWin 6.8 reads scripts from kwin/ again; 6.7 on Wayland used kwin-wayland/.
+  xdg.dataFile."kwin/scripts/ghostty-tile" = {
     source = ./kwin-script;
     recursive = true;
   };
 
   # kwinrc is owned and rewritten by Plasma, so the plugin is toggled with
-  # kwriteconfig6 instead of being managed as a file.
-  home.activation.enableGhosttyKwinScript = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+  # kwriteconfig6 instead of being managed as a file. Runs after linkGeneration so
+  # the script is already in place when KWin is told to reconfigure.
+  home.activation.enableGhosttyKwinScript = lib.hm.dag.entryAfter [ "linkGeneration" ] ''
     run ${pkgs.kdePackages.kconfig}/bin/kwriteconfig6 \
       --file kwinrc --group Plugins --key ghostty-tileEnabled true
 
