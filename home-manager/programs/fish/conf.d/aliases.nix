@@ -9,9 +9,6 @@
   # dictionary (sdcv + LEXiTRON, offline EN<->TH)
   dict = "sdcv -n --color";
 
-  # fish
-  ef = "exec fish";
-
   # tmux
   # git
   gst = "git status";

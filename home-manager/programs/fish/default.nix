@@ -22,29 +22,9 @@
         body = builtins.readFile ./functions/killport.fish;
         description = "kill process by port via fzf";
       };
-      pgcsv = {
-        body = builtins.readFile ./functions/pgcsv.fish;
-        description = "run SQL/CSV through postgres and view with csvlens";
-      };
-      devBackend = {
-        body = builtins.readFile ./functions/devBackend.fish;
-        description = "run air dev server, auto-refresh pgcsv on form design saves";
-      };
-      htmlLive = {
-        body = builtins.readFile ./functions/htmlLive.fish;
-        description = "start live-reload preview server and open browser";
-      };
       cdf = {
         body = builtins.readFile ./functions/cdf.fish;
         description = "fuzzy cd; defaults to cwd, --home for HOME, --hidden for dotfiles";
-      };
-      dps = {
-        body = builtins.readFile ./functions/dps.fish;
-        description = "docker ps with csvlens viewer";
-      };
-      drm = {
-        body = builtins.readFile ./functions/drm.fish;
-        description = "remove stopped containers; --pick for fzf multi-select stop+rm";
       };
       fipre = {
         body = builtins.readFile ./functions/fipre.fish;
@@ -57,14 +37,6 @@
       roblox-macro = {
         body = builtins.readFile ./functions/roblox-macro.fish;
         description = "loop xdotool input into roblox-gs without touching real mouse";
-      };
-      flist = {
-        body = builtins.readFile ./functions/flist.fish;
-        description = "list custom fish functions with descriptions";
-      };
-      alist = {
-        body = builtins.readFile ./functions/alist.fish;
-        description = "list shell aliases with fzf picker or --csv for csvlens view";
       };
       aflist = {
         body = builtins.readFile ./functions/aflist.fish;
